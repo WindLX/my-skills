@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术文献综述写作"
+  short_description: "按证据、技术边界与自然中文规范撰写和重构技术文献综述"
+  default_prompt: "使用 $write-technical-literature-review 重构并撰写一份逻辑清楚、证据可追踪且保证边界明确的技术综述。"

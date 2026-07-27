@@ -1,0 +1,25 @@
+[project]
+name = "my-skills"
+version = "0.1.0"
+description = "Manage and install a personal catalog of Codex skills"
+readme = "README.md"
+authors = [
+    { name = "windlx", email = "1418043337@qq.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.16.0",
+]
+
+[project.scripts]
+my-skills = "my_skills.cli:app"
+skills = "my_skills.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.1",
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pi DeepSeek Book Translation"
+  short_description: "Translate Markdown books with Pi and DeepSeek Flash"
+  default_prompt: "Use $pi-deepseek-book-translation to translate and structurally validate a Markdown book."
