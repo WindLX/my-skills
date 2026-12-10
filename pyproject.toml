@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Manage and install a personal catalog of Codex skills"
 readme = "README.md"
 authors = [
-    { name = "windlx", email = "1418043337@qq.com" }
+    { name = "windlx" }
 ]
 requires-python = ">=3.12"
 dependencies = [
